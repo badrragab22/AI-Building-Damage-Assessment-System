@@ -33,6 +33,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # The checkpoint is looked up in these places, in order.
 CHECKPOINT_CANDIDATES = [
+    BASE_DIR / "Transfer learning" / "models" / "resnet50_best.pth",
     BASE_DIR / "models" / "resnet50_best.pth",
     BASE_DIR / "resnet50_best.pth",
 ]
