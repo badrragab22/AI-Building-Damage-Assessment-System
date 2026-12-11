@@ -198,7 +198,7 @@ Please read these before relying on the output:
 - Fatma Ibrahim Ahmed
 - Malak Adham Mohamed
 - Mennatallah Saeed Mohamed El-Sayed Mogahed
-- Nayra Maged Ibrahim
+- Nayera Maged Ibrahim
 
 ## References
 
